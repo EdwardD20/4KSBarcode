@@ -50,6 +50,8 @@
 		645EA2462E9FF90600AE6D00 /* 4KSBarcode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 4KSBarcode.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		64644D26309CBFE300975642 /* Cheaters Solitaire.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "Cheaters Solitaire.xcodeproj"; sourceTree = "<group>"; };
 		64644D50309CBFE300975642 /* XPaddle.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = XPaddle.xcodeproj; sourceTree = "<group>"; };
+		64645E7C30B5CC9E002B7680 /* Cheaters Solitaire.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "Cheaters Solitaire.xcodeproj"; sourceTree = "<group>"; };
+		64645EA630B5CC9E002B7680 /* XPaddle.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = XPaddle.xcodeproj; sourceTree = "<group>"; };
 		6470A4A130678DB50079B8AE /* Cheaters Solitaire.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "Cheaters Solitaire.xcodeproj"; sourceTree = "<group>"; };
 		6470A4B730678DB50079B8AE /* XPaddle.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = XPaddle.xcodeproj; sourceTree = "<group>"; };
 		6486E6243069C7A200606D3A /* Cheaters Solitaire.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "Cheaters Solitaire.xcodeproj"; sourceTree = "<group>"; };
@@ -161,6 +163,8 @@
 				64B49C4730A2388E001F672B /* XPaddle.xcodeproj */,
 				64B8C27830A36255007C8ED3 /* XPaddle.xcodeproj */,
 				64B8C24E30A36255007C8ED3 /* Cheaters Solitaire.xcodeproj */,
+				64CF4B3B30A36A820067395D /* XPaddle.xcodeproj */,
+				64CF4B1130A36A820067395D /* Cheaters Solitaire.xcodeproj */,
 			);
 			name = "Recovered References";
 			sourceTree = "<group>";
@@ -276,6 +280,20 @@
 			sourceTree = "<group>";
 		};
 		64644D72309CBFE300975642 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		64645EC630B5CC9E002B7680 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		64645EC830B5CC9E002B7680 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -592,6 +610,10 @@
 					ProjectRef = 644E1A093073078A000C6CD4 /* Cheaters Solitaire.xcodeproj */;
 				},
 				{
+					ProductGroup = 64645EC830B5CC9E002B7680 /* Products */;
+					ProjectRef = 64645E7C30B5CC9E002B7680 /* Cheaters Solitaire.xcodeproj */;
+				},
+				{
 					ProductGroup = 6486F7653069C9CE00606D3A /* Products */;
 					ProjectRef = 6486F1543069C9CE00606D3A /* Cheaters Solitaire.xcodeproj */;
 				},
@@ -666,6 +688,10 @@
 				{
 					ProductGroup = 64A583BC306D4AA20089BA56 /* Products */;
 					ProjectRef = 64A58394306D4AA20089BA56 /* XPaddle.xcodeproj */;
+				},
+				{
+					ProductGroup = 64645EC630B5CC9E002B7680 /* Products */;
+					ProjectRef = 64645EA630B5CC9E002B7680 /* XPaddle.xcodeproj */;
 				},
 				{
 					ProductGroup = 640C6D9C3069C4B900E351E0 /* Products */;
@@ -897,7 +923,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				DEVELOPMENT_TEAM = 7WNRPT262U;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -916,7 +942,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 4.1.1;
+				MARKETING_VERSION = 4.1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = org.danleys.4KSBarcode;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -940,7 +966,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				DEVELOPMENT_TEAM = 7WNRPT262U;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -959,7 +985,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 4.1.1;
+				MARKETING_VERSION = 4.1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = org.danleys.4KSBarcode;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -983,7 +1009,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				DEVELOPMENT_TEAM = 7WNRPT262U;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -997,7 +1023,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 4.1.1;
+				MARKETING_VERSION = 4.1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = org.danleys.4KSBarcode.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				RESOURCES_TARGETED_DEVICE_FAMILY = "";
@@ -1021,7 +1047,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 23;
+				CURRENT_PROJECT_VERSION = 24;
 				DEVELOPMENT_TEAM = 7WNRPT262U;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -1035,7 +1061,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 4.1.1;
+				MARKETING_VERSION = 4.1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = org.danleys.4KSBarcode.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				RESOURCES_TARGETED_DEVICE_FAMILY = "";
